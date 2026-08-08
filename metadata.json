@@ -1,0 +1,6 @@
+{
+  "name": "AI Client Finder",
+  "description": "Find Businesses. Discover Opportunities. Build Websites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
